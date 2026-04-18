@@ -1,0 +1,45 @@
+
+
+
+Breakpoint=D:/Clion/STM32/Other/dji-holder-control/Libraries/PID/PID.h:110, State=BP_STATE_DISABLED
+GraphedExpression="values[0]", DisplayFormat=DISPLAY_FORMAT_DEC, Color=#e56a6f
+GraphedExpression="values[1]", DisplayFormat=DISPLAY_FORMAT_DEC, Color=#35792b
+GraphedExpression="values[2]", DisplayFormat=DISPLAY_FORMAT_DEC, Color=#769dda, Show=0
+GraphedExpression="values[3]", DisplayFormat=DISPLAY_FORMAT_DEC, Color=#b14f0d, Show=0
+OpenDocument="startup_stm32f407xx.s", FilePath="D:/Clion/STM32/Other/dji-holder-control/startup_stm32f407xx.s", Line=54
+OpenDocument="DebugTask.cpp", FilePath="D:/Clion/STM32/Other/dji-holder-control/Application/DebugTask.cpp", Line=0
+OpenDocument="main.c", FilePath="D:/Clion/STM32/Other/dji-holder-control/Core/Src/main.c", Line=65
+OpenDocument="stm32f4xx_hal_tim.c", FilePath="D:/Clion/STM32/Other/dji-holder-control/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c", Line=3958
+OpenDocument="tasks.c", FilePath="D:/Clion/STM32/Other/dji-holder-control/Middlewares/Third_Party/FreeRTOS/Source/tasks.c", Line=3633
+OpenToolbar="Debug", Floating=0, x=0, y=0
+OpenWindow="Global Data", DockArea=RIGHT, x=0, y=0, w=1140, h=732, TabPos=1, TopOfStack=0, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
+OpenWindow="Local Data", DockArea=RIGHT, x=0, y=0, w=1140, h=732, TabPos=2, TopOfStack=0, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
+OpenWindow="Watched Data 1", DockArea=RIGHT, x=0, y=0, w=1140, h=732, TabPos=0, TopOfStack=1, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
+OpenWindow="Data Sampling", DockArea=LEFT, x=0, y=0, w=491, h=732, TabPos=1, TopOfStack=1, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0, VisibleTab=0, UniformSampleSpacing=0
+OpenWindow="Power Sampling", DockArea=LEFT, x=0, y=0, w=491, h=732, TabPos=0, TopOfStack=0, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0, UniformSampleSpacing=0
+OpenWindow="Timeline", DockArea=BOTTOM, x=0, y=0, w=1835, h=608, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=1, DataPaneShown=1, PowerPaneShown=0, CodePaneShown=0, PinCursor="Cursor Movable", TimePerDiv="100 ms / Div", TimeStampFormat="Time", DataGraphDrawAsPoints=0, DataGraphLegendShown=1, DataGraphUniformSampleSpacing=0, DataGraphLegendPosition="88;27", DataGraphShowNamesAtCursor=0, PowerGraphDrawAsPoints=0, PowerGraphLegendShown=0, PowerGraphAvgFilterTime=Off, PowerGraphAvgFilterLen=Off, PowerGraphUniformSampleSpacing=0, PowerGraphLegendPosition="1517;0", CodeGraphLegendShown=0, CodeGraphLegendPosition="1456;0"
+OpenWindow="Console", DockArea=BOTTOM, x=1, y=0, w=724, h=608, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
+SmartViewPlugin="", Page="", Toolbar="Hidden", Window="SmartView 1"
+TableHeader="Global Data", SortCol="Name", SortOrder="ASCENDING", VisibleCols=["Name";"Value";"Location";"Size";"Type";"Access";"Scope"], ColWidths=[271;100;161;93;160;0;586]
+TableHeader="Watched Data 1", SortCol="Expression", SortOrder="ASCENDING", VisibleCols=["Expression";"Value";"Location";"Refresh";"Access"], ColWidths=[411;230;219;105;141]
+TableHeader="Local Data", SortCol="Name", SortOrder="ASCENDING", VisibleCols=["Name";"Value";"Location";"Size";"Type";"Access";"Scope"], ColWidths=[100;158;105;100;100;0;142]
+TableHeader="Data Sampling Table", SortCol="None", SortOrder="ASCENDING", VisibleCols=["Index";"Time";" values[0]";" values[1]";" values[2]";" values[3]"], ColWidths=[100;100;100;100;100;100]
+TableHeader="Data Sampling Setup", SortCol="Expression", SortOrder="ASCENDING", VisibleCols=["Expression";"Value";"Type";"Min";"Max";"Average";"# Changes";"Min. Change";"Max. Change"], ColWidths=[229;108;100;100;100;137;165;182;188]
+TableHeader="Power Sampling", SortCol="None", SortOrder="ASCENDING", VisibleCols=["Index";"Time";"Ch 0"], ColWidths=[100;100;291]
+TableHeader="RegisterSelectionDialog", SortCol="None", SortOrder="ASCENDING", VisibleCols=[], ColWidths=[]
+TableHeader="TargetExceptionDialog", SortCol="Name", SortOrder="ASCENDING", VisibleCols=["Name";"Value";"Address";"Description"], ColWidths=[200;100;100;320]
+WatchedExpression="pinchAngle", Window=Watched Data 1
+WatchedExpression="rollAngle", Window=Watched Data 1
+WatchedExpression="yawAngle", Window=Watched Data 1
+WatchedExpression="PID_yaw_imu", Window=Watched Data 1
+WatchedExpression="PID_yaw", Window=Watched Data 1
+WatchedExpression="PID_pitch", Window=Watched Data 1
+WatchedExpression="yaw_speed", Window=Watched Data 1
+WatchedExpression="values", RefreshRate=5, Window=Watched Data 1
+WatchedExpression="imu_yaw_enable", Window=Watched Data 1
+WatchedExpression="huart6", Window=Watched Data 1
+WatchedExpression="PitchMotor", Window=Watched Data 1
+WatchedExpression="YawMotor", Window=Watched Data 1
+WatchedExpression="yaw_speed_vision", RefreshRate=1, Window=Watched Data 1
+WatchedExpression="pitch_speed_vision", RefreshRate=1, Window=Watched Data 1
+WatchedExpression="stabilizer_enabled", RefreshRate=1, Window=Watched Data 1
